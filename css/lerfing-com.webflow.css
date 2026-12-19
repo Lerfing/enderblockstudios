@@ -1166,11 +1166,11 @@
   padding-top: 3px;
 }
 
-.link-block, .link-block-2, .link-block-3, .link-block-4, .link-block-5 {
+.link-block, .link-block-2, .link-block-3, .link-block-4 {
   text-decoration: none;
 }
 
-.link-block-6 {
+.link-block-5, .link-block-6 {
   width: 100%;
   text-decoration: none;
 }
